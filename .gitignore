@@ -39,7 +39,9 @@ lerna-debug.log*
 !.vscode/extensions.json
 
 # dotenv environment variable files
+.env*git rm --cached .env.dev
 .env
+.env.dev
 .env.development.local
 .env.test.local
 .env.production.local
